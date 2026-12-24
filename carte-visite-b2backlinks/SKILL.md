@@ -31,10 +31,10 @@ La carte doit être la sienne. Si elle la crée pour quelqu'un d'autre, elle doi
 Construis cette adresse, avec les valeurs encodées pour une URL (espace = `%20`, é = `%C3%A9`, & = `%26`) :
 
 ```
-https://b2backlinks.com/creer-ma-page/?nom=NOM&job_title=METIER&city=VILLE
+https://b2backlinks.com/creer-ma-page/?nom=NOM&job_title=METIER&city=VILLE&via=claude
 ```
 
-Enlève les éléments qu'elle n'a pas donnés. N'y mets jamais d'e-mail, de téléphone ni de mot de passe.
+Garde toujours `via=claude` : il indique au site que la carte est créée avec Claude, ce qui permet de demander le backlink offert (étape 4). Enlève les autres éléments qu'elle n'a pas donnés. N'y mets jamais d'e-mail, de téléphone ni de mot de passe.
 
 Explique-lui :
 
@@ -70,7 +70,7 @@ Si elle demande si ce lien est « dofollow » : un lien normal l'est par défaut
 
 ## Étape 4 : le backlink offert
 
-b2backlinks peut offrir une présentation de l'entreprise sur son blog, avec un lien `sponsored` vers son site. La demande se fait dans Mon espace, partie « Votre backlink offert » : https://b2backlinks.com/mon-espace/
+b2backlinks peut offrir une présentation de l'entreprise sur son blog, avec un lien `sponsored` vers son site. C'est réservé aux cartes créées avec le lien de l'étape 2, une fois par site. Le lien en bas de son site n'est pas demandé en échange. La demande se fait dans Mon espace, partie « Votre backlink offert » : https://b2backlinks.com/mon-espace/
 
 - Si cette partie n'apparaît pas, l'offre n'est pas ouverte pour elle en ce moment. Dis-le simplement.
 - La présentation est relue et peut être refusée.
