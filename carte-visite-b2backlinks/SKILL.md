@@ -17,7 +17,7 @@ Ne lui en fais pas créer une autre. Demande l'adresse de sa carte, si elle ne l
 
 - **Retirer son numéro :** dans Mon espace, vider le champ « Téléphone », puis enregistrer. Le bouton « Enregistrer le contact » disparaît aussi. S'il y a un bouton « Appeler » ou « WhatsApp », le supprimer dans la liste des liens.
 - **Sortir de l'annuaire :** dans Mon espace, cliquer sur « Me retirer de l'annuaire maintenant ». La carte reste en ligne.
-- **Supprimer toute la carte :** il n'y a pas de bouton pour cela dans Mon espace. Elle le demande à contact@b2backlinks.com, depuis l'e-mail de son compte, avec l'adresse de sa carte. Propose-lui le texte du message ; c'est elle qui l'envoie. Si elle a la carte Pro, dis-lui d'annuler aussi son abonnement dans Mon espace.
+- **Supprimer toute la carte :** dans Mon espace, partie « Supprimer ma carte » (onglet « Compte »), elle coche la case puis clique sur le bouton. La page n'est plus en ligne, et ses informations sont effacées après 30 jours. Son compte reste ouvert. En cas d'erreur, elle écrit à contact@b2backlinks.com pendant ces 30 jours. Avec un abonnement payant encore actif, le site lui demande de le résilier d'abord. C'est elle qui supprime, jamais toi à sa place.
 
 Ne dis pas que la carte est supprimée tant que son adresse s'ouvre encore. Ne promets pas de délai.
 
