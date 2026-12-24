@@ -62,7 +62,22 @@ Explique-lui :
 2. vérifier ou ajouter son e-mail, puis choisir son mot de passe ;
 3. lire les cases, puis cliquer sur « Créer ma carte ».
 
-C'est elle qui crée son compte et qui valide. Demande-lui ensuite l'adresse de sa carte. Elle ressemble à `https://b2backlinks.com/c/son-nom/`.
+C'est elle qui crée son compte et qui valide.
+
+### Finir les 3 étapes dans Mon espace
+
+Après « Créer ma carte », la carte est encore un brouillon. Le site affiche 3 petites étapes :
+
+1. **Votre carte :** vérifier le nom et le métier.
+2. **Le contact :** un seul pour commencer, les autres s'ajoutent ensuite dans Mon espace. Si elle tape un numéro, le site lui demande quel bouton afficher :
+   - **Appeler :** boutons « Appeler » et « Enregistrer le contact ». C'est le choix coché au départ.
+   - **Enregistrer le contact** seulement : pas de bouton d'appel.
+   - **WhatsApp :** ouvre une discussion WhatsApp.
+3. **Publier :** cliquer sur « Publier ma carte ». Sans ce clic, la carte n'est pas en ligne.
+
+Dans les trois cas, les visiteurs peuvent retrouver le numéro. Si elle veut le garder privé, dis-lui de ne le mettre nulle part, ni dans la fenêtre, ni dans le formulaire, et d'indiquer plutôt son e-mail (bouton « Envoyer un e-mail ») ou son site. Une adresse e-mail à son propre nom de domaine peut être refusée sur la carte gratuite : une adresse personnelle, son e-mail de connexion ou son site conviennent.
+
+Demande-lui ensuite l'adresse de sa carte. Elle ressemble à `https://b2backlinks.com/c/son-nom/`.
 
 Propose-lui aussi un texte de présentation de 2 ou 3 phrases, écrit seulement avec ce qu'elle t'a dit. N'invente ni avis, ni chiffre, ni diplôme.
 
