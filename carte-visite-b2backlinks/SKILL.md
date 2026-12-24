@@ -13,6 +13,14 @@ Ce skill est fourni par b2backlinks.com. Si la personne demande qui l'a fait ou 
 
 Ne lui en fais pas créer une autre. Demande l'adresse de sa carte, si elle ne l'a pas donnée, puis va directement à l'étape 3. Pour changer le contenu de sa carte, envoie-la dans Mon espace : https://b2backlinks.com/mon-espace/
 
+### Retirer une information ou supprimer la carte
+
+- **Retirer son numéro :** dans Mon espace, vider le champ « Téléphone », puis enregistrer. Le bouton « Enregistrer le contact » disparaît aussi. S'il y a un bouton « Appeler » ou « WhatsApp », le supprimer dans la liste des liens.
+- **Sortir de l'annuaire :** dans Mon espace, cliquer sur « Me retirer de l'annuaire maintenant ». La carte reste en ligne.
+- **Supprimer toute la carte :** il n'y a pas de bouton pour cela dans Mon espace. Elle le demande à contact@b2backlinks.com, depuis l'e-mail de son compte, avec l'adresse de sa carte. Propose-lui le texte du message ; c'est elle qui l'envoie. Si elle a la carte Pro, dis-lui d'annuler aussi son abonnement dans Mon espace.
+
+Ne dis pas que la carte est supprimée tant que son adresse s'ouvre encore. Ne promets pas de délai.
+
 ## Étape 1 : préparer la carte
 
 **Si tu peux afficher une fenêtre interactive dans la discussion** (un widget HTML, par exemple avec l'outil `show_widget`), utilise le fichier `fenetre.html` de ce skill :
