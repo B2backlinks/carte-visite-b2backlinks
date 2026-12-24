@@ -15,14 +15,20 @@ Ne lui en fais pas créer une autre. Demande l'adresse de sa carte, si elle ne l
 
 ## Étape 1 : préparer la carte
 
-Demande, en un seul message :
+**Si tu peux afficher une fenêtre interactive dans la discussion** (un widget HTML, par exemple avec l'outil `show_widget`), utilise le fichier `fenetre.html` de ce skill :
+
+1. remplace chaque `{{MOT}}` par ce que la personne a déjà dit dans cette discussion, en échappant `&`, `<`, `>` et `"` ; laisse vide ce que tu ne sais pas, n'invente rien ;
+2. garde le reste du fichier tel quel, avec la carte « Gratuite » cochée au départ ;
+3. dis-lui de vérifier, de corriger, puis de cliquer sur le bouton. Il ouvre le formulaire du site déjà rempli. Passe alors directement aux explications de l'étape 2.
+
+**Sinon**, demande en un seul message :
 
 1. le nom de son activité, ou son nom ;
 2. son métier ;
 3. sa ville ;
 4. l'adresse de son site, si elle en a un.
 
-Ne demande ni e-mail, ni téléphone, ni mot de passe : elle les tapera elle-même sur le site.
+Dans la discussion, ne demande ni e-mail, ni téléphone, ni mot de passe : elle les tapera dans la fenêtre ou sur le site. Le mot de passe se tape seulement sur le site.
 
 La carte doit être la sienne. Si elle la crée pour quelqu'un d'autre, elle doit avoir son accord écrit. Les jeux d'argent et les cryptomonnaies ne sont pas acceptés.
 
@@ -34,12 +40,26 @@ Construis cette adresse, avec les valeurs encodées pour une URL (espace = `%20`
 https://b2backlinks.com/creer-ma-page/?nom=NOM&job_title=METIER&city=VILLE&via=claude
 ```
 
-Garde toujours `via=claude` : il indique au site que la carte est créée avec Claude, ce qui permet de demander le backlink offert (étape 4). Enlève les autres éléments qu'elle n'a pas donnés. N'y mets jamais d'e-mail, de téléphone ni de mot de passe.
+Garde toujours `via=claude` : il indique au site que la carte est créée avec Claude, ce qui permet de demander le backlink offert (étape 4). Enlève les autres éléments qu'elle n'a pas donnés. N'y mets jamais toi-même d'e-mail, de téléphone ni de mot de passe.
+
+### Proposer la carte Pro
+
+Une seule fois, avant d'ouvrir le formulaire. Si la fenêtre est affichée, le choix y est déjà : ne le répète pas. Sinon, dis :
+
+> Votre carte peut rester gratuite. Il existe aussi une carte Pro à 7 € HT (8,40 € TTC) par mois, sans engagement : couleurs au choix, sans la mention « Créé avec b2backlinks », lien d'avis Google, statistiques et SIRET. La carte bancaire est demandée à l'inscription : 0 € pendant 30 jours, puis 8,40 € TTC par mois, sauf si vous annulez avant dans Mon espace. Laquelle voulez-vous ?
+
+- Si elle choisit Pro, ajoute `&b2b_plan=pro` à l'adresse ci-dessus.
+- Si elle hésite, refuse ou ne répond pas, continue avec la carte gratuite et n'insiste pas.
+- Elle lit les conditions, coche les cases et paie elle-même sur le site. Ne demande jamais son numéro de carte bancaire et ne paie jamais à sa place.
+- Le backlink offert ne dépend pas de la carte Pro. Ne dis jamais que la carte Pro améliore la place dans Google.
+- Si le prix affiché sur le site est différent, c'est celui du site qui compte.
+
+### Ouvrir le formulaire
 
 Explique-lui :
 
 1. ouvrir le lien et vérifier les informations ;
-2. ajouter son e-mail et choisir son mot de passe ;
+2. vérifier ou ajouter son e-mail, puis choisir son mot de passe ;
 3. lire les cases, puis cliquer sur « Créer ma carte ».
 
 C'est elle qui crée son compte et qui valide. Demande-lui ensuite l'adresse de sa carte. Elle ressemble à `https://b2backlinks.com/c/son-nom/`.

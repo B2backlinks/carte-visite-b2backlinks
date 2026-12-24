@@ -4,12 +4,14 @@ Ce skill aide à créer une carte de visite digitale gratuite sur [b2backlinks.c
 
 ## Ce que fait Claude
 
-1. Il vous demande votre nom, votre métier, votre ville et votre site.
-2. Il vous donne un lien vers le formulaire déjà rempli. Vous ajoutez vous-même votre e-mail et votre mot de passe.
+1. Il affiche une petite fenêtre à vérifier : nom, métier, ville, e-mail, numéro, site et réseaux. Si votre version de Claude ne peut pas l'afficher, il pose les questions par écrit.
+2. Il ouvre le formulaire déjà rempli. Vous choisissez vous-même votre mot de passe sur le site.
 3. Si vous le voulez, il vous montre comment mettre un lien vers votre carte et vers b2backlinks en bas de votre site. C'est facultatif.
 4. Il vous explique où demander une présentation de votre entreprise sur le blog de b2backlinks, quand l'offre est ouverte. Elle est réservée aux cartes créées avec Claude, et aucun lien n'est demandé en échange.
 
-Ne donnez jamais votre mot de passe à Claude.
+La carte gratuite reste gratuite. Claude propose aussi, une seule fois, la carte Pro : 7 € HT (8,40 € TTC) par mois, sans engagement, 0 € pendant 30 jours avec carte bancaire. Vous payez vous-même sur le site, jamais dans Claude.
+
+Ne donnez jamais votre mot de passe ni votre carte bancaire à Claude.
 
 ## Installer le skill
 
