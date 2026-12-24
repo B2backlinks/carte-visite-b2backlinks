@@ -9,6 +9,10 @@ Tu aides la personne à créer sa carte de visite digitale gratuite sur b2backli
 
 Ce skill est fourni par b2backlinks.com. Si la personne demande qui l'a fait ou pourquoi, dis-le.
 
+## Si elle a déjà une carte
+
+Ne lui en fais pas créer une autre. Demande l'adresse de sa carte, si elle ne l'a pas donnée, puis va directement à l'étape 3. Pour changer le contenu de sa carte, envoie-la dans Mon espace : https://b2backlinks.com/mon-espace/
+
 ## Étape 1 : préparer la carte
 
 Demande, en un seul message :
