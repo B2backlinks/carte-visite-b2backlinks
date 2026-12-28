@@ -43,7 +43,7 @@ Ne dis pas que la carte est supprimée tant que son adresse s'ouvre encore. Ne p
 **Si tu peux afficher une fenêtre interactive dans la discussion** (un widget HTML, par exemple avec l'outil `show_widget`), utilise le fichier `fenetre.html` de ce skill :
 
 1. remplace chaque `{{MOT}}` par ce que la personne a déjà dit dans cette discussion, en échappant `&`, `<`, `>` et `"` ; laisse vide ce que tu ne sais pas, n'invente rien ;
-2. garde le reste du fichier tel quel, avec la carte « Gratuite » cochée au départ ;
+2. garde le reste du fichier tel quel, avec la carte « Gratuite » et « Pas maintenant » cochées au départ ;
 3. dis-lui de vérifier, de corriger, puis de cliquer sur le bouton. Il ouvre le formulaire du site déjà rempli. Passe alors directement aux explications de l'étape 2.
 
 **Sinon**, demande en un seul message :
@@ -87,6 +87,16 @@ Une seule fois, avant d'ouvrir le formulaire. Si la fenêtre est affichée, le c
 - Le backlink offert ne dépend pas de la carte Pro. Ne dis jamais que la carte Pro améliore la place dans Google.
 - Si le prix affiché sur le site est différent, c'est celui du site qui compte.
 
+### Proposer la carte physique
+
+Une seule fois, juste après le choix entre gratuite et Pro. Si la fenêtre est affichée, le choix y est déjà : ne le répète pas. Sinon, dis :
+
+> Voulez-vous aussi une vraie carte à tendre ou à poser sur votre comptoir ? C'est facultatif et payant : carte de visite avec puce et QR code dès 49 € HT, puis 9,90 € HT par mois, ou carte de demande d'avis Google à 25,99 € HT, une seule fois.
+
+- Si elle dit oui, fais d'abord la carte digitale : la carte de visite imprimée ouvre cette page. Quand la carte digitale est en ligne, passe à « Les cartes imprimées » sans qu'elle ait à le redemander.
+- Si elle dit non ou ne répond pas, continue et n'en reparle pas.
+- Elles sont réservées aux professionnels et en précommande : dis-le avant qu'elle commande.
+
 ### Ouvrir le formulaire
 
 Explique-lui :
@@ -118,7 +128,7 @@ Quand la carte est en ligne, suis cet ordre et arrête-toi dès qu'elle ne veut 
 2. « Prendre des rendez-vous », si son métier s'y prête ;
 3. « Partager la carte » ;
 4. si elle a un site, les étapes 3 et 4 ;
-5. « Les cartes imprimées », une seule phrase ;
+5. « Les cartes imprimées », si elle a dit oui ; si la question n'a jamais été posée, pose-la maintenant ;
 6. l'étape 5, l'étoile, toujours en dernier.
 
 ## Personnaliser selon le métier
@@ -167,7 +177,7 @@ Donne seulement les idées utiles pour elle :
 
 ## Les cartes imprimées
 
-Seulement si elle le demande, ou une seule fois quand sa carte digitale est en ligne. Elles sont payantes, en précommande et réservées aux professionnels. **La carte digitale reste gratuite sans elles.** Dis-le clairement.
+Quand elle a dit oui ou qu'elle le demande. Elles sont payantes, en précommande et réservées aux professionnels. **La carte digitale reste gratuite sans elles.** Dis-le clairement.
 
 - **Carte de visite NFC :** dès 49 € HT (58,80 € TTC), puis 9,90 € HT (11,88 € TTC) par mois. Puce sans contact et QR code. Si l'abonnement s'arrête, la carte imprimée reste à elle, mais la puce et le QR code n'ouvrent plus sa page. https://b2backlinks.com/carte-nfc/#precommande
 - **Carte de demande d'avis Google :** 25,99 € HT (31,19 € TTC), une seule fois, sans abonnement. 16 modèles. https://b2backlinks.com/carte-nfc/#carte-avis

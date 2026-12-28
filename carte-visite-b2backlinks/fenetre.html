@@ -34,6 +34,12 @@
 <label class="c"><input type="radio" name="bplan" value="" checked><span>Gratuite<br><small>0 €, sans carte bancaire</small></span></label>
 <label class="c"><input type="radio" name="bplan" value="pro"><span>Pro : 7 € HT (8,40 € TTC) par mois<br><small>Couleurs au choix, sans la mention « Créé avec b2backlinks », lien d'avis Google, statistiques et SIRET. Carte bancaire demandée, 0 € pendant 30 jours, puis 8,40 € TTC par mois. Sans engagement, annulable avant dans Mon espace.</small></span></label>
 </fieldset>
+<fieldset><legend>Une vraie carte en plus ? <small>facultatif, pour les professionnels, en précommande</small></legend>
+<label class="c"><input type="radio" name="bphy" value="" checked><span>Pas maintenant</span></label>
+<label class="c"><input type="radio" name="bphy" value="visite"><span>Carte de visite avec puce et QR code<br><small>Dès 49 € HT (58,80 € TTC), puis 9,90 € HT (11,88 € TTC) par mois. Elle ouvre votre carte digitale.</small></span></label>
+<label class="c"><input type="radio" name="bphy" value="avis"><span>Carte de demande d'avis Google<br><small>25,99 € HT (31,19 € TTC), une seule fois, sans abonnement. 16 modèles.</small></span></label>
+<div class="e" id="bphye" aria-live="polite" style="color:inherit"></div>
+</fieldset>
 <div id="bs" hidden><label for="b13">Votre SIRET ? <small>facultatif, 14 chiffres</small></label><input id="b13" data-h="siret" maxlength="20" inputmode="numeric" value="{{SIRET}}" aria-describedby="b13e"><div class="e" id="b13e" aria-live="polite"></div></div>
 <button type="button" id="bok">C'est juste, ouvrir ma carte</button>
 </div>
@@ -47,6 +53,8 @@ if(/^\{\{[A-Z]+\}\}$/.test(i.value))i.value='';
 i.addEventListener('input',function(){if(document.getElementById(i.id+'e'))err(i,'')});
 });
 f.querySelectorAll('[name=bplan]').forEach(function(r){r.addEventListener('change',function(){s.hidden=!pro()})});
+var phy=function(){return f.querySelector('[name=bphy]:checked').value};
+f.querySelectorAll('[name=bphy]').forEach(function(r){r.addEventListener('change',function(){document.getElementById('bphye').textContent=phy()?'Rien à payer maintenant. Créez d\'abord votre carte digitale, puis revenez ici : nous choisirons le modèle ensemble.':''})});
 document.getElementById('bok').addEventListener('click',function(){
 var bad=null,q=new URLSearchParams(),h=new URLSearchParams();
 var ko=function(i,t){err(i,t);bad=bad||i};
@@ -65,6 +73,7 @@ if(bad){bad.focus();return}
 q.set('via','claude');if(pro())q.set('b2b_plan','pro');
 var u='https://b2backlinks.com/creer-ma-page/?'+q+'#infos&'+h;
 if(typeof openLink==='function')openLink(u);else window.open(u,'_blank','noopener');
+if(phy()&&typeof sendPrompt==='function')sendPrompt(phy()==='avis'?'Ma carte digitale est en ligne. Aidez-moi à choisir ma carte de demande d\'avis Google.':'Ma carte digitale est en ligne. Aidez-moi à choisir ma carte de visite imprimée.');
 });
 })();
 </script>
