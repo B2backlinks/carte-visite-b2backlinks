@@ -8,6 +8,8 @@ Ce skill aide à créer une carte de visite digitale gratuite sur [b2backlinks.c
 2. Il ouvre le formulaire déjà rempli. Vous choisissez vous-même votre mot de passe sur le site.
 3. Si vous le voulez, il vous montre comment mettre un lien vers votre carte et vers b2backlinks en bas de votre site. C'est facultatif.
 4. Il vous explique où demander une présentation de votre entreprise sur le blog de b2backlinks, quand l'offre est ouverte. Elle est réservée aux cartes créées avec Claude, et aucun lien n'est demandé en échange.
+5. Il aide aussi à choisir les bons boutons selon le métier, à allumer la prise de rendez-vous et à partager la carte : vitrine, bio, site, QR code.
+6. Si vous le demandez, il prépare une carte imprimée NFC ou une carte de demande d'avis Google. Elles sont payantes et réservées aux professionnels.
 
 La carte gratuite reste gratuite. Claude propose aussi, une seule fois, la carte Pro : 7 € HT (8,40 € TTC) par mois, sans engagement, 0 € pendant 30 jours avec carte bancaire. Vous payez vous-même sur le site, jamais dans Claude.
 
@@ -18,7 +20,7 @@ Ne donnez jamais votre mot de passe ni votre carte bancaire à Claude.
 1. Téléchargez [carte-visite-b2backlinks.zip](https://github.com/B2backlinks/carte-visite-b2backlinks/raw/main/carte-visite-b2backlinks.zip).
 2. Dans les réglages de Claude, activez l'exécution de code et la création de fichiers.
 3. Ouvrez Plugins, puis Add et Upload plugin, et choisissez le fichier ZIP.
-4. Écrivez : « Aide-moi à créer ma carte sur b2backlinks.com ».
+4. Tapez `/carte-visite-b2backlinks`, ou écrivez : « Aide-moi à créer ma carte sur b2backlinks.com ».
 
 ## Il vous a aidé ?
 

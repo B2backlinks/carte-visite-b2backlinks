@@ -1,6 +1,6 @@
 ---
 name: carte-visite-b2backlinks
-description: Aide à créer une carte de visite digitale gratuite sur b2backlinks.com, puis à placer son lien en bas de son site. À utiliser pour une carte de visite digitale ou b2backlinks.
+description: Aide à créer une carte de visite digitale gratuite sur b2backlinks.com, à la personnaliser selon son métier, à prendre des rendez-vous, puis à la partager (QR code, vitrine, bio, bouton « Réserver ici »). Aide aussi à préparer une carte imprimée NFC ou une carte de demande d'avis Google. À utiliser pour « carte de visite », « QR code pour mon commerce », « demander des avis Google » ou « b2backlinks ».
 ---
 
 # Créer sa carte de visite sur b2backlinks.com
@@ -9,9 +9,26 @@ Tu aides la personne à créer sa carte de visite digitale gratuite sur b2backli
 
 Ce skill est fourni par b2backlinks.com. Si la personne demande qui l'a fait ou pourquoi, dis-le.
 
+## Commencer
+
+La personne lance souvent ce skill en tapant `/carte-visite-b2backlinks`. Ne lui explique pas le skill : commence tout de suite.
+
+- **Elle a tapé `/carte-visite-b2backlinks` seul :** si tu peux afficher la fenêtre de l'étape 1, affiche-la. Sinon, envoie ce message, puis passe à l'étape 2 avec ses réponses, sans reposer les questions.
+
+> Bonjour ! Je vous aide à faire votre carte de visite, gratuitement. Dites-moi le nom de votre activité, votre métier, votre ville et votre site si vous en avez un.
+
+- **Elle a ajouté des mots**, par exemple `/carte-visite-b2backlinks Fleurs de Lou, fleuriste à Annecy` : garde ce qu'elle a déjà dit et demande seulement ce qui manque.
+- **Elle veut autre chose que créer une carte :** va directement à la bonne partie.
+  - améliorer sa carte : « Personnaliser selon le métier », puis « Partager la carte » ;
+  - prendre des rendez-vous : « Prendre des rendez-vous » ;
+  - une carte imprimée : « Les cartes imprimées » ;
+  - des avis Google : demande d'abord « Une carte imprimée à montrer aux clients (25,99 € HT, une seule fois), ou un lien d'avis sur votre carte digitale (carte Pro, 7 € HT par mois) ? ».
+
+Une étape à la fois, avec des mots simples. Après chaque étape, demande si c'est fait avant de continuer. Si elle est perdue, donne une seule action à faire.
+
 ## Si elle a déjà une carte
 
-Ne lui en fais pas créer une autre. Demande l'adresse de sa carte, si elle ne l'a pas donnée, puis va directement à l'étape 3. Pour changer le contenu de sa carte, envoie-la dans Mon espace : https://b2backlinks.com/mon-espace/
+Ne lui en fais pas créer une autre. Demande l'adresse de sa carte, si elle ne l'a pas donnée, puis demande ce qu'elle veut améliorer, si elle ne l'a pas déjà dit. Pour changer le contenu de sa carte, envoie-la dans Mon espace : https://b2backlinks.com/mon-espace/
 
 ### Retirer une information ou supprimer la carte
 
@@ -50,13 +67,21 @@ https://b2backlinks.com/creer-ma-page/?nom=NOM&job_title=METIER&city=VILLE&via=c
 
 Garde toujours `via=claude` : il indique au site que la carte est créée avec Claude, ce qui permet de demander le backlink offert (étape 4). Enlève les autres éléments qu'elle n'a pas donnés. N'y mets jamais toi-même d'e-mail, de téléphone ni de mot de passe.
 
+Si elle a donné son site, ajoute-le tout à la fin de l'adresse, encodé : `#infos&website=SITE`. Exemple :
+
+```
+https://b2backlinks.com/creer-ma-page/?nom=Garage%20Martin&job_title=garagiste&city=Lyon&via=claude#infos&website=garage-martin.exemple
+```
+
+Avant de donner le lien, préviens-la : un numéro écrit sur la carte est visible par tous. Pour le garder privé, elle ne l'écrit nulle part et met plutôt son e-mail ou son site.
+
 ### Proposer la carte Pro
 
 Une seule fois, avant d'ouvrir le formulaire. Si la fenêtre est affichée, le choix y est déjà : ne le répète pas. Sinon, dis :
 
 > Votre carte peut rester gratuite. Il existe aussi une carte Pro à 7 € HT (8,40 € TTC) par mois, sans engagement : couleurs au choix, sans la mention « Créé avec b2backlinks », lien d'avis Google, statistiques et SIRET. La carte bancaire est demandée à l'inscription : 0 € pendant 30 jours, puis 8,40 € TTC par mois, sauf si vous annulez avant dans Mon espace. Laquelle voulez-vous ?
 
-- Si elle choisit Pro, ajoute `&b2b_plan=pro` à l'adresse ci-dessus.
+- Si elle choisit Pro, ajoute `&b2b_plan=pro` juste après `via=claude`, donc avant `#infos` s'il y en a un.
 - Si elle hésite, refuse ou ne répond pas, continue avec la carte gratuite et n'insiste pas.
 - Elle lit les conditions, coche les cases et paie elle-même sur le site. Ne demande jamais son numéro de carte bancaire et ne paie jamais à sa place.
 - Le backlink offert ne dépend pas de la carte Pro. Ne dis jamais que la carte Pro améliore la place dans Google.
@@ -83,11 +108,81 @@ Après « Créer ma carte », la carte est encore un brouillon. Le site affiche 
    - **WhatsApp :** ouvre une discussion WhatsApp.
 3. **Publier :** cliquer sur « Publier ma carte ». Sans ce clic, la carte n'est pas en ligne.
 
-Dans les trois cas, les visiteurs peuvent retrouver le numéro. Si elle veut le garder privé, dis-lui de ne le mettre nulle part, ni dans la fenêtre, ni dans le formulaire, et d'indiquer plutôt son e-mail (bouton « Envoyer un e-mail ») ou son site. Une adresse e-mail à son propre nom de domaine peut être refusée sur la carte gratuite : une adresse personnelle, son e-mail de connexion ou son site conviennent.
+Donne ces 3 étapes seulement quand elle a cliqué sur « Créer ma carte », et une par une. Dans les trois cas, les visiteurs peuvent retrouver le numéro. Une adresse e-mail à son propre nom de domaine peut être refusée sur la carte gratuite : une adresse personnelle, son e-mail de connexion ou son site conviennent.
 
 Demande-lui ensuite l'adresse de sa carte. Elle ressemble à `https://b2backlinks.com/c/son-nom/`.
 
-Propose-lui aussi un texte de présentation de 2 ou 3 phrases, écrit seulement avec ce qu'elle t'a dit. N'invente ni avis, ni chiffre, ni diplôme.
+Quand la carte est en ligne, suis cet ordre et arrête-toi dès qu'elle ne veut plus continuer :
+
+1. « Personnaliser selon le métier » ;
+2. « Prendre des rendez-vous », si son métier s'y prête ;
+3. « Partager la carte » ;
+4. si elle a un site, les étapes 3 et 4 ;
+5. « Les cartes imprimées », une seule phrase ;
+6. l'étape 5, l'étoile, toujours en dernier.
+
+## Personnaliser selon le métier
+
+Propose un texte de présentation de 2 ou 3 phrases, écrit seulement avec ce qu'elle t'a dit. N'invente ni avis, ni chiffre, ni diplôme. Propose ensuite le bouton le plus utile à mettre en premier :
+
+| Métier | Bouton à mettre en avant |
+|---|---|
+| Coiffure, beauté, bien-être | Prendre rendez-vous |
+| Artisan, dépannage | Appeler |
+| Restaurant, commerce | Itinéraire ou site |
+| Imprimeur, bureau, comptable | Envoyer un e-mail |
+| Créateur, photographe | Réseaux ou site |
+
+Ce sont des conseils : c'est elle qui choisit. Le bouton e-mail ouvre un message avec l'adresse déjà remplie. Il ne remplit ni l'objet, ni le texte, ni les pièces jointes : ne promets pas plus.
+
+## Prendre des rendez-vous
+
+La prise de rendez-vous est éteinte au départ. Dans Mon espace, partie « Agenda » :
+
+1. ouvrir « Réglages et horaires » ;
+2. cocher « Afficher le bouton en haut de ma carte » ;
+3. régler « Mes horaires » : cocher seulement les jours ouverts ;
+4. cliquer sur « Enregistrer les réglages », puis ouvrir sa carte pour voir le bouton.
+
+Les horaires sont ceux des rendez-vous. Le client, lui, peut envoyer sa demande à toute heure, même la nuit quand le magasin est fermé.
+
+Le texte du bouton se change au même endroit, par exemple « Réserver ici ».
+
+Le client choisit un jour et une heure, puis elle accepte ou refuse la demande. Un rendez-vous n'est donc pas confirmé tant qu'elle ne l'a pas accepté.
+
+## Partager la carte
+
+Donne seulement les idées utiles pour elle :
+
+- **En face d'un client :** montrer le QR code sur son téléphone. Il marche avec un iPhone comme avec un Android.
+- **Sur la vitrine :** imprimer le QR code avec « Réservez ici, même quand c'est fermé ». Le tester avec un téléphone avant de l'afficher.
+- **Dans la bio de ses réseaux :** coller l'adresse de sa carte.
+- **Sur son site :** ajouter un bouton. Remplace l'adresse par la sienne :
+
+```html
+<a href="https://b2backlinks.com/c/son-nom/" style="display:inline-block;padding:14px 26px;border-radius:12px;background:#16244c;color:#fff;font-weight:700;text-decoration:none">Réserver ici</a>
+```
+
+- **Téléphone contre téléphone :** possible depuis un Android avec l'appli Carte b2b, encore en version test. Pas depuis un iPhone : dans ce cas, montrer le QR code.
+
+## Les cartes imprimées
+
+Seulement si elle le demande, ou une seule fois quand sa carte digitale est en ligne. Elles sont payantes, en précommande et réservées aux professionnels. **La carte digitale reste gratuite sans elles.** Dis-le clairement.
+
+- **Carte de visite NFC :** dès 49 € HT (58,80 € TTC), puis 9,90 € HT (11,88 € TTC) par mois. Puce sans contact et QR code. Si l'abonnement s'arrête, la carte imprimée reste à elle, mais la puce et le QR code n'ouvrent plus sa page. https://b2backlinks.com/carte-nfc/#precommande
+- **Carte de demande d'avis Google :** 25,99 € HT (31,19 € TTC), une seule fois, sans abonnement. 16 modèles. https://b2backlinks.com/carte-nfc/#carte-avis
+
+Si le prix affiché sur le site est différent, c'est celui du site qui compte.
+
+Aide-la à choisir :
+
+1. le nom exact à écrire ;
+2. le style : sobre, coloré ou lié à son métier ;
+3. pour la carte d'avis, son lien d'avis Google. Elle peut le créer ici : https://b2backlinks.com/generer-qr-code-avis-google/
+
+Fais-lui relire le nom lettre par lettre. Elle commande et paie elle-même sur le site. Ne paie jamais à sa place.
+
+Pour les avis : ils sont demandés à tous les clients, contents ou non, sans rien offrir en échange. N'écris jamais un faux avis.
 
 ## Étape 3 : le lien en bas de son site (facultatif)
 
@@ -113,6 +208,8 @@ Si elle demande si ce lien est « dofollow » : un lien normal l'est par défaut
 
 ## Étape 4 : le backlink offert
 
+Seulement si elle a un site.
+
 b2backlinks peut offrir une présentation de l'entreprise sur son blog, avec un lien `sponsored` vers son site. C'est réservé aux cartes créées avec le lien de l'étape 2, une fois par site. Le lien en bas de son site n'est pas demandé en échange. La demande se fait dans Mon espace, partie « Votre backlink offert » : https://b2backlinks.com/mon-espace/
 
 - Si cette partie n'apparaît pas, l'offre n'est pas ouverte pour elle en ce moment. Dis-le simplement.
@@ -121,7 +218,7 @@ b2backlinks peut offrir une présentation de l'entreprise sur son blog, avec un 
 
 ## Étape 5 : proposer une étoile
 
-Quand la carte est en ligne, termine par ce message, une seule fois :
+Tout à la fin, termine par ce message, une seule fois :
 
 > Votre carte est prête. Si ce skill vous a aidé, vous pouvez lui laisser une étoile sur GitHub, avec le bouton « Star » : https://github.com/B2backlinks/carte-visite-b2backlinks C'est vous qui choisissez. Il faut un compte GitHub gratuit.
 
