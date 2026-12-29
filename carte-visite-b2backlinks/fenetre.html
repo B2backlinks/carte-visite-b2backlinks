@@ -32,11 +32,11 @@
 </div></fieldset>
 <fieldset><legend>Quelle carte voulez-vous ?</legend>
 <label class="c"><input type="radio" name="bplan" value="" checked><span>Gratuite<br><small>0 €, sans carte bancaire</small></span></label>
-<label class="c"><input type="radio" name="bplan" value="pro"><span>Pro : 7 € HT (8,40 € TTC) par mois<br><small>Couleurs au choix, sans la mention « Créé avec b2backlinks », lien d'avis Google, statistiques et SIRET. Carte bancaire demandée, 0 € pendant 30 jours, puis 8,40 € TTC par mois. Sans engagement, annulable avant dans Mon espace.</small></span></label>
+<label class="c"><input type="radio" name="bplan" value="pro"><span>Pro : 7 € HT (8,40 € TTC) par mois<br><small>Couleurs au choix, sans la mention « Créé avec b2backlinks », lien d'avis Google, statistiques, SIRET et appli Android pour l'envoyer sans contact. Carte bancaire demandée, 0 € pendant 30 jours, puis 8,40 € TTC par mois. Sans engagement, annulable avant dans Mon espace.</small></span></label>
 </fieldset>
 <fieldset><legend>Une vraie carte en plus ? <small>facultatif, pour les professionnels, en précommande</small></legend>
 <label class="c"><input type="radio" name="bphy" value="" checked><span>Pas maintenant</span></label>
-<label class="c"><input type="radio" name="bphy" value="visite"><span>Carte de visite avec puce et QR code<br><small>Dès 49 € HT (58,80 € TTC), puis 9,90 € HT (11,88 € TTC) par mois. Elle ouvre votre carte digitale.</small></span></label>
+<label class="c"><input type="radio" name="bphy" value="visite"><span>Carte de visite avec puce et QR code<br><small>Dès 49 € HT (58,80 € TTC), puis 9,90 € HT (11,88 € TTC) par mois. Elle ouvre votre carte digitale. Carte Pro en ligne comprise.</small></span></label>
 <label class="c"><input type="radio" name="bphy" value="avis"><span>Carte de demande d'avis Google<br><small>25,99 € HT (31,19 € TTC), une seule fois, sans abonnement. 16 modèles.</small></span></label>
 <div class="e" id="bphye" aria-live="polite" style="color:inherit"></div>
 </fieldset>
@@ -52,9 +52,10 @@ f.querySelectorAll('input:not([type=radio])').forEach(function(i){
 if(/^\{\{[A-Z]+\}\}$/.test(i.value))i.value='';
 i.addEventListener('input',function(){if(document.getElementById(i.id+'e'))err(i,'')});
 });
-f.querySelectorAll('[name=bplan]').forEach(function(r){r.addEventListener('change',function(){s.hidden=!pro()})});
 var phy=function(){return f.querySelector('[name=bphy]:checked').value};
-f.querySelectorAll('[name=bphy]').forEach(function(r){r.addEventListener('change',function(){document.getElementById('bphye').textContent=phy()?'Rien à payer maintenant. Créez d\'abord votre carte digitale, puis revenez ici : nous choisirons le modèle ensemble.':''})});
+var dit=function(){s.hidden=!pro();document.getElementById('bphye').textContent=!phy()?'':pro()&&phy()==='visite'?'La carte Pro est déjà comprise dans cette carte physique : choisissez « Gratuite » plus haut, cela suffit pour commencer.':'Rien à payer maintenant. Créez d\'abord votre carte digitale, puis revenez ici : nous choisirons le modèle ensemble.'};
+f.querySelectorAll('[name=bplan],[name=bphy]').forEach(function(r){r.addEventListener('change',dit)});
+dit();
 document.getElementById('bok').addEventListener('click',function(){
 var bad=null,q=new URLSearchParams(),h=new URLSearchParams();
 var ko=function(i,t){err(i,t);bad=bad||i};
