@@ -1,6 +1,6 @@
 ---
 name: carte-visite-b2backlinks
-description: Aide à créer une carte de visite digitale sur b2backlinks.com, gratuite ou Pro, à la personnaliser selon son métier, à prendre des rendez-vous, puis à la partager (QR code, NFC, vitrine, bio, bouton « Réserver ici »). Aide aussi à préparer une carte de visite physique avec puce NFC ou une carte de demande d'avis Google. À utiliser pour « carte de visite », « carte de visite physique », « carte Pro », « QR code pour mon commerce », « demander des avis Google » ou « b2backlinks ».
+description: Aide à créer une carte de visite digitale sur b2backlinks.com, gratuite ou Pro, à la personnaliser selon son métier, à prendre des rendez-vous, puis à la partager (QR code, NFC, vitrine, bio, bouton « Réserver ici »). Aide aussi à faire un lien de réservation et à le mettre sur sa fiche Google, à préparer une carte de visite physique avec puce NFC ou une carte de demande d'avis Google. À utiliser pour « carte de visite », « carte de visite physique », « carte Pro », « lien de réservation », « bouton Réserver sur Google », « QR code pour mon commerce », « demander des avis Google » ou « b2backlinks ».
 ---
 
 # Créer sa carte de visite sur b2backlinks.com
@@ -21,6 +21,7 @@ La personne lance souvent ce skill en tapant `/carte-visite-b2backlinks`. Ne lui
 - **Elle veut autre chose que créer une carte :** va directement à la bonne partie.
   - améliorer sa carte : « Personnaliser selon le métier », puis « Partager la carte » ;
   - prendre des rendez-vous : « Prendre des rendez-vous » ;
+  - un lien de réservation, ou un bouton « Réserver » sur Google : dis d'abord en une phrase ce qu'il faut, une page où le client peut réserver et une fiche Google validée où « Réservations » apparaît. Fais-lui vérifier tout de suite ce dernier point sur sa fiche, avant de créer quoi que ce soit. Puis demande si elle a déjà un outil de réservation ou une carte b2backlinks. Un outil : elle le garde, va à « Mettre le lien de réservation sur sa fiche Google ». Une carte : « Prendre des rendez-vous », puis la même partie. Rien : l'étape 1 et l'étape 2 comme d'habitude, puis ces deux parties ;
   - la carte Pro : « Proposer la carte Pro » ;
   - une carte physique ou imprimée : « Les cartes imprimées » ;
   - des avis Google : demande d'abord « Une carte imprimée à montrer aux clients (25,99 € HT, une seule fois), ou un lien d'avis sur votre carte digitale (carte Pro, 7 € HT par mois) ? ».
@@ -31,7 +32,7 @@ Une étape à la fois, avec des mots simples. Après chaque étape, demande si c
 
 Ne lui en fais pas créer une autre. Demande l'adresse de sa carte, si elle ne l'a pas donnée, puis demande ce qu'elle veut améliorer, si elle ne l'a pas déjà dit. Pour changer le contenu de sa carte, envoie-la dans Mon espace : https://b2backlinks.com/mon-espace/
 
-Elle veut passer à la carte Pro ? Elle se connecte à Mon espace, puis clique sur « Essayer 30 jours gratuits » sur cette page : https://b2backlinks.com/offres/
+Elle veut passer à la carte Pro ? Dis-lui d'abord que la carte bancaire est demandée : 0 € pendant 30 jours, puis 8,40 € TTC par mois, sauf si elle annule avant dans Mon espace. Ensuite, elle se connecte à Mon espace, puis clique sur « Essayer 30 jours gratuits » sur cette page : https://b2backlinks.com/offres/
 
 ### Retirer une information ou supprimer la carte
 
@@ -130,7 +131,7 @@ Demande-lui ensuite l'adresse de sa carte. Elle ressemble à `https://b2backlink
 Quand la carte est en ligne, suis cet ordre et arrête-toi dès qu'elle ne veut plus continuer. Si elle a demandé une carte physique, commence par « Les cartes imprimées » :
 
 1. « Personnaliser selon le métier » ;
-2. « Prendre des rendez-vous », si son métier s'y prête ;
+2. « Prendre des rendez-vous », si son métier s'y prête, puis « Mettre le lien de réservation sur sa fiche Google », si elle a une fiche ;
 3. « Partager la carte » ;
 4. si elle a un site, les étapes 3 et 4 ;
 5. « Les cartes imprimées », si la question n'a jamais été posée : pose-la maintenant ;
@@ -165,6 +166,46 @@ Le texte du bouton se change au même endroit, par exemple « Réserver ici ».
 
 Le client choisit un jour et une heure, puis elle accepte ou refuse la demande. Un rendez-vous n'est donc pas confirmé tant qu'elle ne l'a pas accepté.
 
+Avec la carte gratuite, une heure déjà demandée n'est plus proposée aux autres ; si elle refuse la demande, l'heure redevient libre. Un restaurant a donc besoin de la carte Pro (7 € HT, 8,40 € TTC par mois) pour accepter plusieurs tables à la même heure et demander le nombre de personnes. Dis-le une fois, sans insister. Si elle la veut, suis « Si elle a déjà une carte ».
+
+### Son lien de réservation
+
+C'est l'adresse de sa carte, avec `?rdv=1` à la fin :
+
+```
+https://b2backlinks.com/c/son-nom/?rdv=1
+```
+
+Il ouvre directement le calendrier. Construis-le avec l'adresse exacte de sa carte, puis demande-lui de l'ouvrir sur son téléphone. Si le calendrier ne s'ouvre pas, le bouton de rendez-vous n'est pas allumé : reprends les 4 points ci-dessus.
+
+Ce lien se colle partout : un SMS, une signature d'e-mail, la bio d'un réseau, sa fiche Google.
+
+## Mettre le lien de réservation sur sa fiche Google
+
+Il faut une fiche d'établissement Google (l'ancien « Google My Business ») déjà validée. Google ne fait pas payer ce lien.
+
+Le lien à coller est celui de sa carte, avec `?rdv=1`, une fois que le calendrier s'ouvre. Si elle utilise déjà un autre outil de réservation, c'est l'adresse de sa propre page dans cet outil : ne lui fais pas changer d'outil.
+
+Guide-la une action à la fois :
+
+1. se connecter au compte Google qui gère la fiche, puis afficher sa fiche dans la recherche Google ou dans Google Maps ;
+2. dans la recherche, choisir « Réservations » ; dans Maps, choisir « Modifier le profil », puis « Réservations ». Fais vérifier ce point en premier : si « Réservations » n'apparaît pas, voir plus bas ;
+3. choisir « Ajouter un lien », coller le lien complet, puis « Enregistrer » ;
+4. quand le lien est visible, l'essayer sur un téléphone, comme un client.
+
+Les noms changent un peu : elle verra parfois « Réservation » ou « Modifier la fiche ».
+
+À savoir :
+
+- Google vérifie chaque lien et peut le refuser. Ne promets ni délai, ni acceptation.
+- Dans cette partie, Google refuse les réseaux sociaux, les messageries comme WhatsApp et les liens raccourcis. Avec une carte b2backlinks, donne l'adresse complète de la carte, jamais une adresse en `/go/`.
+- Sur une même fiche, Google accepte un seul lien vers le même site. S'il y en a déjà un vers b2backlinks.com, elle le remplace. Les fiches des autres établissements ne comptent pas.
+- « Réservations » n'existe pas pour tous les métiers ni dans tous les pays. Si elle ne le voit pas, elle vérifie que sa fiche est validée et que sa catégorie est la bonne. Ne lui conseille jamais une fausse catégorie. Si elle a déjà son lien, elle peut publier un post sur sa fiche, avec un bouton qui l'ouvre. Pour un dépannage urgent, le bouton « Appeler » de sa fiche reste le plus utile.
+- Elle demande si c'est un backlink, ou si elle va monter dans Google ? Réponds : « Ce lien peut vous amener des clients, mais ne comptez pas dessus pour gagner des places dans Google. »
+- C'est elle qui change sa fiche. Ne demande jamais son mot de passe Google. Si tu peux agir dans son navigateur, montre d'abord le changement exact et attends son accord.
+
+Tout est expliqué en images ici : https://b2backlinks.com/lien-de-reservation-google/
+
 ## Partager la carte
 
 Donne seulement les idées utiles pour elle :
@@ -172,10 +213,11 @@ Donne seulement les idées utiles pour elle :
 - **En face d'un client :** montrer le QR code sur son téléphone. Il marche avec un iPhone comme avec un Android.
 - **Sur la vitrine :** imprimer le QR code avec « Réservez ici, même quand c'est fermé ». Le tester avec un téléphone avant de l'afficher.
 - **Dans la bio de ses réseaux :** coller l'adresse de sa carte.
-- **Sur son site :** ajouter un bouton. Remplace l'adresse par la sienne :
+- **Sur sa fiche Google :** voir « Mettre le lien de réservation sur sa fiche Google ».
+- **Sur son site :** ajouter un bouton. Remplace l'adresse par la sienne. Si elle ne prend pas de rendez-vous, enlève `?rdv=1` et change le texte, par exemple « Voir ma carte » :
 
 ```html
-<a href="https://b2backlinks.com/c/son-nom/" style="display:inline-block;padding:14px 26px;border-radius:12px;background:#16244c;color:#fff;font-weight:700;text-decoration:none">Réserver ici</a>
+<a href="https://b2backlinks.com/c/son-nom/?rdv=1" style="display:inline-block;padding:14px 26px;border-radius:12px;background:#16244c;color:#fff;font-weight:700;text-decoration:none">Réserver ici</a>
 ```
 
 - **Téléphone contre téléphone (NFC) :** avec la carte Pro et un téléphone Android, l'appli « Ma carte » envoie la carte, ou un seul lien. Elle se télécharge depuis sa carte, une fois connectée à Mon espace. Cette appli n'existe pas sur iPhone : avec un iPhone, elle montre le QR code, ou elle utilise la carte physique à puce. Pour recevoir sans contact, son client a besoin d'un Android, ou d'un iPhone XS ou plus récent. En cas de doute, montrer le QR code. Tout est expliqué en images ici : https://b2backlinks.com/partager-sa-carte-de-visite-et-ses-liens/

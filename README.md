@@ -8,7 +8,7 @@ Ce skill aide à créer une carte de visite digitale gratuite sur [b2backlinks.c
 2. Il ouvre le formulaire déjà rempli. Vous choisissez vous-même votre mot de passe sur le site.
 3. Si vous le voulez, il vous montre comment mettre un lien vers votre carte et vers b2backlinks en bas de votre site. C'est facultatif.
 4. Il vous explique où demander une présentation de votre entreprise sur le blog de b2backlinks, quand l'offre est ouverte. Elle est réservée aux cartes créées avec Claude, et aucun lien n'est demandé en échange.
-5. Il aide aussi à choisir les bons boutons selon le métier, à allumer la prise de rendez-vous et à partager la carte : vitrine, bio, site, QR code.
+5. Il aide aussi à choisir les bons boutons selon le métier, à allumer la prise de rendez-vous et à partager la carte : vitrine, bio, site, QR code. Il montre aussi comment faire un lien de réservation et le mettre sur sa fiche Google.
 6. Si vous le voulez, il prépare une vraie carte à tendre à vos clients : une carte de visite avec puce NFC et QR code (dès 49 € HT, puis 9,90 € HT par mois, carte Pro en ligne comprise), ou une carte de demande d'avis Google (25,99 € HT, une seule fois). Elles sont réservées aux professionnels.
 
 La carte gratuite reste gratuite. Claude propose aussi, une seule fois, la carte Pro : 7 € HT (8,40 € TTC) par mois, sans engagement, 0 € pendant 30 jours avec carte bancaire. Vous payez vous-même sur le site, jamais dans Claude.
